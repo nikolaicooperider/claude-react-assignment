@@ -1,0 +1,5 @@
+Prompt 1: "Create a React component called TodoApp that is not Hello World. It must support adding todos, toggling completed, and deleting items. Use React hooks and clean component structure."
+
+Prompt 2: "Enhance TodoApp so todos persist in localStorage. Use useEffect to save and initialize state from storage safely."
+
+Prompt 3: "Add simple professional styling (no external libraries) and a filter UI for All / Active / Done. Keep it accessible and readable."
